@@ -12,7 +12,7 @@ Funcionalidade: Registro de Usuário com Sucesso
   Cenário: Validar retornar status code 201 ao cadastrar um novo usuário
       Dado que a API está rodando na porta 3000
       E que o usuário não existe na base de dados
-      Quando eu monto uma requisição POST com o corpo (payload) válido de um novo usuário (ex: {"email": "novo@usuario.com", "senha": "senha123"})
+      Quando eu monto uma requisição POST com o corpo (payload) válido de um novo usuário (ex: {"username": "novo@usuario.com", "password": "senha123"})
       E eu envio a requisição para "http://localhost:3000/user/register"
       Então o corpo da requisição deve estar formatado corretamente em JSON e conter os campos obrigatórios
       E a API deve processar a requisição
@@ -23,7 +23,7 @@ Funcionalidade: Registro de Usuário com Sucesso
   Cenário: Validar retornar status code 409 ao cadastrar um usuário já cadastrado na base
       Dado que a API está rodando na porta 3000
       E que o usuário já existe na base de dados
-      Quando eu monto uma requisição POST com o corpo (payload) válido de um usuário que já existe na base de dados (ex: {"email": "novo@usuario.com", "senha": "senha123"})
+      Quando eu monto uma requisição POST com o corpo (payload) válido de um usuário que já existe na base de dados (ex: {"username": "novo@usuario.com", "password": "senha123"})
       E eu envio a requisição para "http://localhost:3000/user/register"
       Então o corpo da requisição deve estar formatado corretamente em JSON e conter os campos obrigatórios
       E a API deve processar a requisição
