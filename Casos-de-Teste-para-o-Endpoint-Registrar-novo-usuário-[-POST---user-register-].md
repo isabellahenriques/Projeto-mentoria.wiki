@@ -52,7 +52,7 @@ Baseado na ISO-29119-3.
 
 | Campo | Valor |
 | :--- | :--- |
-| ID | 2 |
+| ID | 3 |
 | Título | Validar não permitir cadastrar o usuário com campos em branco |
 | Prioridade | Médio |
 | Rastreabilidade | Endpoint: `Registrar novo usuário` [ POST `/user/register` ] |
