@@ -1,8 +1,11 @@
-### Modelagem, Documentação e Execução de Testes
-Com Júlio de Lima
+Modelagem, Documentação e Execução de Testes <br>
+Com Júlio de Lima <br>
+Inspirado no artigo de John Bach sobre Session-Based Test Management (2001) <br>
+
+***
 
 # Relatório de Sessão
-Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
+
 
 ## Informações da Sessão
 
@@ -37,5 +40,6 @@ Inspirado no artigo de John Bach sobre Session-Based Test Management (2001)
 
 - Devo poder cadastrar sem uma definição de tipagem?
 
-*Material extraído do curso **Modelagem, Documentação e Execução de Testes** com Júlio de Lima.*  
-Saiba mais em [www.juliodelima.com.br](https://www.juliodelima.com.br)
+***
+Material extraído do curso **Modelagem, Documentação e Execução de Testes** com Júlio de Lima.* <br> 
+Saiba mais em [www.juliodelima.com.br](https://www.juliodelima.com.br) <br> 
