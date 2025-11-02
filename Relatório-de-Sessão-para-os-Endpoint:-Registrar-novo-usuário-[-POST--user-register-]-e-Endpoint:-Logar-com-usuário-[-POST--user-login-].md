@@ -19,7 +19,7 @@ Inspirado no artigo de John Bach sobre Session-Based Test Management (2001) <br>
 
 ## Test Charter
 
-> **Explore:** a funcionalidade de onboarding da API de Lista de Compras (Login e Cadastro de Usuário)  
+> **Explore:** a funcionalidade de onboarding da API de Lista de Compras (Login POST /user/login e Cadastro de Usuário POST /user/register )  
 > **Com:** a Heurística VADER  
 > **Para descobrir:** se a API está funcionando corretamente
 
