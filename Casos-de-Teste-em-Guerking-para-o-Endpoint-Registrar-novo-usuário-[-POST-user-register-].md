@@ -7,7 +7,7 @@ Funcionalidade: Registro de Usuário com Sucesso
   Quero fornecer dados válidos para criar uma conta
   Para cadastrar minha lista de compras
 
-  Regra:
+  Regra: O registro de usuário deve ser realizado com um corpo de requisição JSON contendo os campos "username" e "password"
 
   Cenário: Validar retornar status code 201 ao cadastrar um novo usuário
       Dado que a API está rodando na porta 3000
